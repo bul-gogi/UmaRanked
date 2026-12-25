@@ -1,0 +1,6 @@
+/plugin/target/
+**/.env
+*.pdb
+*.lib
+*.exp
+/*.dll
